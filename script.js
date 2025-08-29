@@ -267,3 +267,10 @@ getId("r-copy").addEventListener("click",function(){
         getId("header-copy").innerText=count2;
         navigator.clipboard.writeText(document.getElementById('r-copy').innerText);
 });
+
+// Call history clear
+getId('clear').addEventListener('click',function(){
+     let parent=getId('history-parent');
+     parent.innerHTML=``;
+     arr.length=0;
+});
